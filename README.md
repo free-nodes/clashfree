@@ -1,4 +1,4 @@
-# clash节点、免费clash节点、clash订阅链接、clash免费节点、clash科学上网、clash翻墙、clash for windows、clash教程 每日更新  更新时间 2026-12-04 09:28:14  
+# clash节点、免费clash节点、clash订阅链接、clash免费节点、clash科学上网、clash翻墙、clash for windows、clash教程 每日更新  更新时间 2026-12-04 21:56:59  
 所有免费clash节点都爬取自网络，请勿用于非法用途 。
 
 ## 客户端：
@@ -13257,6 +13257,11 @@ rules:
   - DOMAIN,e3cd8djkclh.ay6tu.adobestats.io,🍃 应用净化
   - DOMAIN,i3bffsy8lz.u0op6.adobestats.io,🍃 应用净化
   - DOMAIN,rupmsjmytiwg.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,osbc1zf17.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,y35gonby2o.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,p16gljzz2p8.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,cyhys6dpc.ay6tu.adobestats.io,🍃 应用净化
+  - DOMAIN,h4jjyl5bp.ay6tu.adobestats.io,🍃 应用净化
   - DOMAIN-SUFFIX,tonec.com,🍃 应用净化
   - DOMAIN-SUFFIX,registeridm.com,🍃 应用净化
   - DOMAIN-SUFFIX,internetdownloadmanager.com,🍃 应用净化
@@ -21052,6 +21057,11 @@ rules:
   - DOMAIN,e3cd8djkclh.ay6tu.adobestats.io,🍃 应用净化
   - DOMAIN,i3bffsy8lz.u0op6.adobestats.io,🍃 应用净化
   - DOMAIN,rupmsjmytiwg.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,osbc1zf17.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,y35gonby2o.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,p16gljzz2p8.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,cyhys6dpc.ay6tu.adobestats.io,🍃 应用净化
+  - DOMAIN,h4jjyl5bp.ay6tu.adobestats.io,🍃 应用净化
   - DOMAIN-SUFFIX,tonec.com,🍃 应用净化
   - DOMAIN-SUFFIX,registeridm.com,🍃 应用净化
   - DOMAIN-SUFFIX,internetdownloadmanager.com,🍃 应用净化
