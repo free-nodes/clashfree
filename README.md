@@ -1,4 +1,4 @@
-# clash节点、免费clash节点、clash订阅链接、clash免费节点、clash科学上网、clash翻墙、clash for windows、clash教程 每日更新  更新时间 2026-12-10 17:00:53  
+# clash节点、免费clash节点、clash订阅链接、clash免费节点、clash科学上网、clash翻墙、clash for windows、clash教程 每日更新  更新时间 2026-12-11 14:09:21  
 所有免费clash节点都爬取自网络，请勿用于非法用途 。
 
 ## 客户端：
@@ -48,7 +48,7 @@
 
 **👉[免费、实用的在线工具](https://tools12345.com/zh)**
 
-## 免费clash节点分享  <a href="https://github.com/free-nodes/clashfree/blob/main/clash20261210.yml" target="_blank">点击下载</a>
+## 免费clash节点分享  <a href="https://github.com/free-nodes/clashfree/blob/main/clash20261211.yml" target="_blank">点击下载</a>
 ```  
 port: 7890
 socks-port: 7891
@@ -13262,6 +13262,9 @@ rules:
   - DOMAIN,p16gljzz2p8.u0op6.adobestats.io,🍃 应用净化
   - DOMAIN,cyhys6dpc.ay6tu.adobestats.io,🍃 应用净化
   - DOMAIN,h4jjyl5bp.ay6tu.adobestats.io,🍃 应用净化
+  - DOMAIN,k1szhxltd.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,cib3ho8x.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,rcvyqkyj5xo.h2uqz.adobestats.io,🍃 应用净化
   - DOMAIN-SUFFIX,tonec.com,🍃 应用净化
   - DOMAIN-SUFFIX,registeridm.com,🍃 应用净化
   - DOMAIN-SUFFIX,internetdownloadmanager.com,🍃 应用净化
@@ -21062,6 +21065,9 @@ rules:
   - DOMAIN,p16gljzz2p8.u0op6.adobestats.io,🍃 应用净化
   - DOMAIN,cyhys6dpc.ay6tu.adobestats.io,🍃 应用净化
   - DOMAIN,h4jjyl5bp.ay6tu.adobestats.io,🍃 应用净化
+  - DOMAIN,k1szhxltd.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,cib3ho8x.u0op6.adobestats.io,🍃 应用净化
+  - DOMAIN,rcvyqkyj5xo.h2uqz.adobestats.io,🍃 应用净化
   - DOMAIN-SUFFIX,tonec.com,🍃 应用净化
   - DOMAIN-SUFFIX,registeridm.com,🍃 应用净化
   - DOMAIN-SUFFIX,internetdownloadmanager.com,🍃 应用净化
