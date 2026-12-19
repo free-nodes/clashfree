@@ -1,4 +1,4 @@
-# clash节点、免费clash节点、clash订阅链接、clash免费节点、clash科学上网、clash翻墙、clash for windows、clash教程 每日更新  更新时间 2026-12-19 04:48:16  
+# clash节点、免费clash节点、clash订阅链接、clash免费节点、clash科学上网、clash翻墙、clash for windows、clash教程 每日更新  更新时间 2026-12-19 13:43:49  
 所有免费clash节点都爬取自网络，请勿用于非法用途 。
 
 ## 客户端：
@@ -46,7 +46,7 @@
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
 
-**👉[免费、实用的在线工具](https://tools12345.com/zh)**
+👉[免费、实用的在线工具](https://tools12345.com/zh)&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;👉[Shadowrocket 共享账号](https://shareid.tools12345.com)&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;👉[游戏、插件、主题等优质资源下载](https://dl.tools12345.com)
 
 ## 免费clash节点分享  <a href="https://github.com/free-nodes/clashfree/blob/main/clash20261219.yml" target="_blank">点击下载</a>
 ```  
